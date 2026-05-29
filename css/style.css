@@ -1,0 +1,73 @@
+body{
+    background-color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Titulo1 {
+    color: yellow;
+    text-align: center;
+}
+
+.presentacion{
+    color: white;
+}
+
+.subpresentacion{
+    color: white;
+}
+
+.btn-habilidades {
+    /* Tipografía y texto */
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px; /* Separa un poco las letras para que se vea más pro */
+
+    /* Estilo del botón */
+    background: transparent; /* Fondo transparente para que use el del body */
+    border: 2px solid #a855f7; /* Borde morado llamativo */
+    padding: 12px 28px;
+    border-radius: 50px; /* Bordes completamente redondeados estilo píldora */
+    cursor: pointer;
+    
+    /* Transición suave para cuando pases el mouse */
+    transition: all 0.3s ease-in-out;
+    
+    /* Sombra de fondo sutil */
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+/* --- EFECTO AL PASAR EL CURSOR (HOVER) --- */
+.btn-habilidades:hover {
+    color: #000000; /* El texto cambia a negro para contrastar */
+    background: #a855f7; /* El botón se rellena de morado */
+    
+    /* Efecto neón: brilla sobre el fondo negro */
+    box-shadow: 0 0 20px #a855f7, 
+                0 0 40px rgba(168, 85, 247, 0.6);
+                
+    transform: translateY(-3px); /* El botón "flota" un poquito hacia arriba */
+}
+
+/* --- EFECTO AL HACER CLIC --- */
+.btn-habilidades:active {
+    transform: translateY(-1px); /* Baja un poco al pulsarlo simulando un click físico */
+}
+
+#habilidades-titulo{
+    color: white;
+}
+
+#habilidades-tecnicas{
+    color: white;
+}
+
+.habilidades-lista{
+    color: white;
+}
+
+#idiomas-titulo{
+    color: white;
+}
