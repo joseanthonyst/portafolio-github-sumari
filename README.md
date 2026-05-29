@@ -1,6 +1,6 @@
 # portafolio-github-sumari
 
-Descripción breve de tu portafolio personal.
+En este proyecto voy a poner en practica el uso de github en proyectos reales
 
 ## Tecnologías
 - HTML5, CSS3, JavaScript
