@@ -53,3 +53,19 @@ body{
 .btn-habilidades:active {
     transform: translateY(-1px); /* Baja un poco al pulsarlo simulando un click físico */
 }
+
+#habilidades-titulo{
+    color: white;
+}
+
+#habilidades-titulo{
+    color: white;
+}
+
+.habilidades-lista{
+    color: white;
+}
+
+#idiomas-titulo{
+    color: white;
+}
